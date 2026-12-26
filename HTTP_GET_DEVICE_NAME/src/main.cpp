@@ -2,11 +2,11 @@
 #include <HTTPClient.h>
  #include <Wire.h>
 // Replace with your network credentials
-const char* ssid = "TTIIoT";
-const char* password = "TTiVNIoT2023";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // The URL of the server you want to connect to
-const char* serverUrl = "http://10.147.37.59:5001/api/checkexist?key=XXV7lnIse9q4YGA11pXA&code=30BB7BBD4D77&devicetype=TEMP"; // Change to your server URL
+const char* serverUrl = "http://10.147.37.59:5001/api/checkexist?key=YOUR_API_KEY&code=30BB7BBD4D77&devicetype=TEMP"; // Change to your server URL
 
 void setup() {
   // Start the Serial communication

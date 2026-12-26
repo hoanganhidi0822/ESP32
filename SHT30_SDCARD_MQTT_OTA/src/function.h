@@ -113,7 +113,7 @@ void setup_wifi() {
     Serial.print("Connecting to ");
     Serial.println(ssid);
 
-    WiFi.begin("TTi Factory", "ttiFactory19@1");
+    WiFi.begin("YOUR_WIFI_SSID", "YOUR_WIFI_PASSWORD");
 
     while (WiFi.status() != WL_CONNECTED) {
         delay(500);

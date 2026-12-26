@@ -2,8 +2,8 @@
 #include "time.h"
 
 
-const char* ssid = "TTIIoT";
-const char* password = "TTiVNIoT2023";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 const char* ntpServer = "CNSDC01.cn.globaltti.net";
 const long  gmtOffset_sec = 7*3600;

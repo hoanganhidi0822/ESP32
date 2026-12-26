@@ -10,10 +10,10 @@ WiFiMulti wifiMulti;
 #include "SHT85.h"  // Make sure this library is installed
 
 #define SHT30_ADDRESS  0x44
-#define WIFI_SSID "TTIIoT"
-#define WIFI_PASSWORD "TTiVNIoT2023"
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
 #define INFLUXDB_URL "http://10.147.37.59:8086"
-#define INFLUXDB_TOKEN "HryhWSaViYzTamTNUA6SZBshr0KEzina1pXFbeGkyhU4ynrtDFdbtyakkaazpz2iPNklpgkL6XMFL3OncN2nOw=="
+#define INFLUXDB_TOKEN "YOUR_INFLUXDB_TOKEN"
 #define INFLUXDB_ORG "00ab82315618550f"
 #define INFLUXDB_BUCKET "HoangAnhESP32"
 #define TZ_INFO "UTC7"

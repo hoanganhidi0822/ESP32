@@ -4,8 +4,8 @@
 #include <ArduinoJson.h>
 #include <EEPROM.h>
 
-const char* ssid = "Hoàng Anh";
-const char* password = "12345678";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 const char* versionUrl = "http://192.168.14.145:5000/version";
 String currentVersion = "";

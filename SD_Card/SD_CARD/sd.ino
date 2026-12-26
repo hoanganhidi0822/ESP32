@@ -8,7 +8,7 @@
 #include "Cipher.h"
 
 /* const char* jsonData = R"(
-{"wifi_ssid":"TTIIoT","wifi_pwd":"TTiVNIoT2023","line_no":"1102","wifi_endcoded":"False","lang":1,"org":"TG3","mqtt_user":"vnmqttlms","mqtt_pwd":"58KnaT3pE98k","mqtt_topic":"/TempControlVNLMS","mqtt_encoded":"False","mqtt_broker":"10.64.20.65","mqtt_port":1883,"DeviceName":"TEMP0022"}
+{"wifi_ssid":"YOUR_WIFI_SSID","wifi_pwd":"YOUR_WIFI_PASSWORD","line_no":"1102","wifi_endcoded":"False","lang":1,"org":"TG3","mqtt_user":"YOUR_MQTT_USER","mqtt_pwd":"YOUR_MQTT_PASSWORD","mqtt_topic":"/TempControlVNLMS","mqtt_encoded":"False","mqtt_broker":"10.64.20.65","mqtt_port":1883,"DeviceName":"TEMP0022"}
 )"; */
 
 char* key = "abcdefghijklmnop";
@@ -117,8 +117,8 @@ void setup() {
         String wifi_pwd_decrypted = cipher->decryptString(doc["wifi_pwd"]);
         String mqtt_pwd_decrypted = cipher->decryptString(doc["mqtt_pwd"]);
 
-        Serial.println("Original String: wifi_pwd : TTiVNIoT2023");
-        Serial.println("Original String: mqtt_pwd : 58KnaT3pE98k");
+        Serial.println("Original String: wifi_pwd : YOUR_WIFI_PASSWORD");
+        Serial.println("Original String: mqtt_pwd : YOUR_MQTT_PASSWORD");
 
         Serial.println("Wifi_encoded: " + String(doc["wifi_encoded"].as<const char*>()));
         Serial.println("Mqtt_encoded: " + String(doc["mqtt_encoded"].as<const char*>()));

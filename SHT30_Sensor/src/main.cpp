@@ -15,16 +15,16 @@
 char boardID[23];
 
 // Replace the next variables with your SSID/Password combination
-const char* ssid = "TTIIoT";
-const char* password = "TTiVNIoT2023";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // Add your MQTT Broker IP address, example:
 // const char* mqtt_server = "192.168.1.144";
 const char* mqtt_server = "10.147.37.59";
 
 // MQTT username and password
-const char* mqtt_username = "hoanganh";
-const char* mqtt_password = "123";
+const char* mqtt_username = "YOUR_MQTT_USER";
+const char* mqtt_password = "YOUR_MQTT_PASSWORD";
 
 WiFiClient espClient;
 PubSubClient client(espClient);
